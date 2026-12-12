@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2104179382676054016",
+        "3_2104179382671777794",
+        "3_2104179382717980672",
+        "3_2104179382692802560"
+      ]
+    },
+    "author_id": "1598702105220599809",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2104179434391753036",
+    "created_at": "2026-09-27T12:00:45.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-27T13:00:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2104179434391753036"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/EAD0wjitGd",
+          "end": 47,
+          "expanded_url": "https://x.com/qinzaicleo34/status/2104179434391753036/photo/1",
+          "media_key": "3_2104179382676054016",
+          "start": 24,
+          "url": "https://t.co/EAD0wjitGd"
+        },
+        {
+          "display_url": "pic.x.com/EAD0wjitGd",
+          "end": 47,
+          "expanded_url": "https://x.com/qinzaicleo34/status/2104179434391753036/photo/1",
+          "media_key": "3_2104179382671777794",
+          "start": 24,
+          "url": "https://t.co/EAD0wjitGd"
+        },
+        {
+          "display_url": "pic.x.com/EAD0wjitGd",
+          "end": 47,
+          "expanded_url": "https://x.com/qinzaicleo34/status/2104179434391753036/photo/1",
+          "media_key": "3_2104179382717980672",
+          "start": 24,
+          "url": "https://t.co/EAD0wjitGd"
+        },
+        {
+          "display_url": "pic.x.com/EAD0wjitGd",
+          "end": 47,
+          "expanded_url": "https://x.com/qinzaicleo34/status/2104179434391753036/photo/1",
+          "media_key": "3_2104179382692802560",
+          "start": 24,
+          "url": "https://t.co/EAD0wjitGd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104179434391753036",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2104179382676054016"
+      },
+      {
+        "media_key": "3_2104179382671777794"
+      },
+      {
+        "media_key": "3_2104179382717980672"
+      },
+      {
+        "media_key": "3_2104179382692802560"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "百分百笨蛋护带我做彩蛋和这个风衣没人看了不想笑 https://t.co/EAD0wjitGd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2104179382676054016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTOMAAgbYAANqVC.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2104179382671777794",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTOMAAfaIAIijUA.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1279,
+        "media_key": "3_2104179382717980672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTOMAAqbIAArj2s.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1277,
+        "media_key": "3_2104179382692802560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTOMAAka8AAnIY8.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104179382676054016",
+            "3_2104179382671777794",
+            "3_2104179382717980672",
+            "3_2104179382692802560"
+          ]
+        },
+        "author_id": "1598702105220599809",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2104179434391753036",
+        "created_at": "2026-09-27T12:00:45.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T13:00:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104179434391753036"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EAD0wjitGd",
+              "end": 47,
+              "expanded_url": "https://x.com/qinzaicleo34/status/2104179434391753036/photo/1",
+              "media_key": "3_2104179382676054016",
+              "start": 24,
+              "url": "https://t.co/EAD0wjitGd"
+            },
+            {
+              "display_url": "pic.x.com/EAD0wjitGd",
+              "end": 47,
+              "expanded_url": "https://x.com/qinzaicleo34/status/2104179434391753036/photo/1",
+              "media_key": "3_2104179382671777794",
+              "start": 24,
+              "url": "https://t.co/EAD0wjitGd"
+            },
+            {
+              "display_url": "pic.x.com/EAD0wjitGd",
+              "end": 47,
+              "expanded_url": "https://x.com/qinzaicleo34/status/2104179434391753036/photo/1",
+              "media_key": "3_2104179382717980672",
+              "start": 24,
+              "url": "https://t.co/EAD0wjitGd"
+            },
+            {
+              "display_url": "pic.x.com/EAD0wjitGd",
+              "end": 47,
+              "expanded_url": "https://x.com/qinzaicleo34/status/2104179434391753036/photo/1",
+              "media_key": "3_2104179382692802560",
+              "start": 24,
+              "url": "https://t.co/EAD0wjitGd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104179434391753036",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2104179382676054016"
+          },
+          {
+            "media_key": "3_2104179382671777794"
+          },
+          {
+            "media_key": "3_2104179382717980672"
+          },
+          {
+            "media_key": "3_2104179382692802560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "百分百笨蛋护带我做彩蛋和这个风衣没人看了不想笑 https://t.co/EAD0wjitGd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-12-02T15:34:32.000Z",
+        "description": "小狗琴崽/精神障碍中/中Eng都ok/无言fo高手/apex低手/04留学生/骂我替我消灾/男友在我生命中是最重要的一环/@xzlqsaki_UvU此泽是完美女人",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 74,
+                "start": 61,
+                "username": "xzlqsaki_UvU"
+              }
+            ]
+          }
+        },
+        "id": "1598702105220599809",
+        "is_identity_verified": false,
+        "location": "海黛布伦史塔德身边",
+        "most_recent_tweet_id": "2104179434391753036",
+        "name": "小狗的碎碎念日记本（恋爱无可救药版）",
+        "pinned_tweet_id": "1884267372422521131",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1598702105220599809/1734256186",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092970145044135937/T0Kjn4JD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1488,
+          "following_count": 1320,
+          "like_count": 7004,
+          "listed_count": 5,
+          "media_count": 630,
+          "tweet_count": 4795
+        },
+        "url": "",
+        "username": "qinzaicleo34",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
